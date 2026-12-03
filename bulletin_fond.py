@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Écrit le bulletin du matin à la main sur un fond aquarelle.
 Usage : python3 bulletin_fond.py fond.png params.json sortie.jpg police.ttf
-params.json : date, tmin, tmax, meteo_texte, trajet, trafic (fluide|perturbe|difficile), trafic_texte, conseil
+params.json : titre (option), sens (option), date, tmin, tmax, meteo_texte, trajet, trafic (fluide|perturbe|difficile), trafic_texte, conseil
 """
 import json, sys
 import numpy as np
@@ -45,7 +45,7 @@ def main(fond, params, out, police):
 
     x = 90 * k
     y = 70 * k
-    d.text((x, y), "Météo & trafic du matin", font=F(64), fill=255, stroke_width=max(1, int(2 * k)), stroke_fill=255)
+    d.text((x, y), p.get("titre", "Météo & trafic du matin"), font=F(64), fill=255, stroke_width=max(1, int(2 * k)), stroke_fill=255)
     d.line([(x - 15 * k, y + 85 * k), (x + 700 * k, y + 80 * k)], fill=170, width=max(2, int(2 * k)))
     d.line([(x + 20 * k, y + 92 * k), (x + 520 * k, y + 90 * k)], fill=90, width=1)
     d.text((x, y + 100 * k), p.get("date", ""), font=F(44), fill=240, stroke_width=max(1, int(1 * k)), stroke_fill=240)
@@ -71,7 +71,7 @@ def main(fond, params, out, police):
             dc.ellipse([cx - r, cy - r, cx + r, cy + r], fill=pastille + (210,))
         y += (48 * len(morceaux) + 26) * k
 
-    d.text((W - 70 * k, 40 * k), "Saint-Gervais  >  Floirac", font=F(28), fill=200, anchor="ra", stroke_width=1, stroke_fill=200)
+    d.text((W - 70 * k, 40 * k), p.get("sens", "Saint-Gervais  >  Floirac"), font=F(28), fill=200, anchor="ra", stroke_width=1, stroke_fill=200)
 
     # pastille : bord doux façon aquarelle
     couleur = couleur.filter(ImageFilter.GaussianBlur(1.5 * k))
