@@ -40,7 +40,17 @@ jobs:
         env:
           KS_PASS: ${{ secrets.KS_PASS }}
           VERSION_CODE: ${{ github.run_number }}
-        run: gradle assembleRelease --no-daemon --stacktrace 2>&1 | tee ../build.log; exit ${PIPESTATUS[0]}
+        run: |
+          # Maven Central renvoie parfois 429 (trop de requêtes) : on réessaie.
+          for essai in 1 2 3 4; do
+            if gradle assembleRelease --no-daemon --stacktrace > ../build.log 2>&1; then
+              tail -20 ../build.log; exit 0
+            fi
+            tail -40 ../build.log
+            grep -q "429\|Could not resolve\|Could not GET" ../build.log || exit 1
+            echo "Échec réseau, nouvel essai dans $((essai * 30)) s"; sleep $((essai * 30))
+          done
+          exit 1
 
       - name: Publication
         env:
