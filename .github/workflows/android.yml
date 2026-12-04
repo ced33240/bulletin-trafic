@@ -1,0 +1,62 @@
+name: Application Android
+
+on:
+  push:
+    branches: [app-android]
+    paths: ['android/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Clé de signature
+        env:
+          KS_B64: ${{ secrets.KS_B64 }}
+        run: |
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > android/app/release.jks
+          else
+            keytool -genkeypair -keystore android/app/release.jks -storepass bulletin -keypass bulletin \
+              -alias bulletin -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Bulletin trajet"
+          fi
+
+      - name: Compilation
+        working-directory: android
+        env:
+          KS_PASS: ${{ secrets.KS_PASS }}
+          VERSION_CODE: ${{ github.run_number }}
+        run: gradle assembleRelease --no-daemon --stacktrace 2>&1 | tee ../build.log; exit ${PIPESTATUS[0]}
+
+      - name: Publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk BulletinTrajet.apk
+          gh release create "v1.0.${{ github.run_number }}" BulletinTrajet.apk \
+            --target "${{ github.sha }}" --latest \
+            --title "Bulletin trajet 1.0.${{ github.run_number }}" \
+            --notes "Application Android du bulletin météo et trafic. Téléchargez BulletinTrajet.apk sur le téléphone puis ouvrez-le pour l'installer."
+
+      - name: Journal en cas d'échec
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tail -c 60000 build.log > echec.log || echo "pas de journal" > echec.log
+          gh release create "echec-${{ github.run_number }}" echec.log --prerelease \
+            --target "${{ github.sha }}" --title "Échec de compilation ${{ github.run_number }}" --notes "Journal de compilation"
