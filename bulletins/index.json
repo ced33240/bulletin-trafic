@@ -1,0 +1,32 @@
+[
+ {
+  "date_iso": "2026-12-03",
+  "date_label": "Jeudi 3 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 8,
+  "tmax": 12,
+  "meteo_texte": "Sec, ciel dégagé, brouillard possible",
+  "trafic": "perturbe",
+  "trafic_texte": "Bouchon Floirac-Artigues, Lormont chargé",
+  "conseil": "Phares allumés, attention au brouillard. Bonne soirée !",
+  "texte": "Bonsoir ! Temps sec, 12° qui descendent vers 8° en soirée, ciel dégagé mais brouillard possible après 20h — Retour Floirac → Saint-Gervais : 🟠 trafic perturbé, rocade extérieure bouchée entre Floirac et Artigues, Lormont chargé (un trafic plus fluide est attendu après 19h). Phares allumés, attention au brouillard. Bonne soirée !",
+  "sources": [
+   {
+    "titre": "Rocade Bordeaux – trafic en direct",
+    "url": "https://www.rocadebordeaux.com/"
+   },
+   {
+    "titre": "Meteociel – ARPEGE heure par heure, Bordeaux",
+    "url": "https://www.meteociel.fr/previsions-arpege-1h/11537/bordeaux.htm"
+   },
+   {
+    "titre": "Météo Sud-Ouest – Bordeaux",
+    "url": "https://www.meteo-sudouest.fr/previsions/ville/bordeaux/33000/gironde"
+   }
+  ],
+  "cree_le": "2026-12-03T16:47:00+01:00",
+  "id": "2026-12-03-soir",
+  "image": "img/2026-12-03-soir.jpg"
+ }
+]
