@@ -22,7 +22,11 @@ public class CheckJob extends JobService {
                 .setPeriodic(15 * 60 * 1000L)
                 .setPersisted(true)
                 .build();
-        js.schedule(info);
+        try {
+            js.schedule(info);
+        } catch (RuntimeException e) {
+            // Sans vérification en arrière-plan, l'application reste utilisable.
+        }
     }
 
     @Override
