@@ -162,6 +162,21 @@ public class MainActivity extends Activity {
         }
         page.addView(seg, wide(12));
 
+        File crash = new File(getFilesDir(), App.CRASH_FILE);
+        if (crash.exists()) {
+            try (java.io.FileInputStream in = new java.io.FileInputStream(crash)) {
+                String trace = new String(Bulletins.readAll(in), java.nio.charset.StandardCharsets.UTF_8);
+                TextView err = text("L'application a planté la dernière fois. Faites une capture d'écran de ce cadre pour Claude :\n\n"
+                        + (trace.length() > 1500 ? trace.substring(0, 1500) : trace), 12, 0xFF8A1C1C, false);
+                err.setTextIsSelectable(true);
+                err.setBackground(box(0xFFFDECEC, 0xFFD23B2B, 10));
+                err.setPadding(dp(12), dp(12), dp(12), dp(12));
+                page.addView(err, wide(12));
+            } catch (Exception ignored) {
+            }
+            crash.delete();
+        }
+
         content = new LinearLayout(this);
         content.setOrientation(LinearLayout.VERTICAL);
         page.addView(content, wide(12));
