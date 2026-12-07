@@ -1,5 +1,35 @@
 [
  {
+  "date_iso": "2026-12-07",
+  "date_label": "Lundi 7 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 1,
+  "tmax": 3,
+  "meteo_texte": "Gris, bruine, froid en soirée",
+  "trafic": "fluide",
+  "trafic_texte": "Rive droite sans incident, dense vers 17h30",
+  "conseil": "Phares allumés, prudence verglas ce soir",
+  "texte": "Bonsoir ! Gris avec de la bruine, 3° en ce moment puis 1° vers 20h — Retour Floirac → Saint-Gervais : 🟢 trafic fluide, aucun incident signalé sur la rive droite ni sur l'A10, mais ça se densifie vers 17h30. Phares allumés et prudence, risque de verglas ce soir.",
+  "sources": [
+   {
+    "titre": "Rocade Bordeaux, trafic en direct",
+    "url": "https://www.rocadebordeaux.com/"
+   },
+   {
+    "titre": "Trafic en direct, rocade de Bordeaux",
+    "url": "https://traficendirect.fr/route/rocade-bordeaux"
+   },
+   {
+    "titre": "AccuWeather Bordeaux",
+    "url": "https://www.accuweather.com/fr/fr/bordeaux/131913/daily-weather-forecast/131913"
+   }
+  ],
+  "cree_le": "2026-12-07T16:48:00+01:00",
+  "id": "2026-12-07-soir",
+  "image": "img/2026-12-07-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-04",
   "date_label": "Vendredi 4 décembre",
   "moment": "soir",
