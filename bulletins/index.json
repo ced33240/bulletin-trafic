@@ -1,5 +1,35 @@
 [
  {
+  "date_iso": "2026-12-08",
+  "date_label": "Mardi 8 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 7,
+  "tmax": 7,
+  "meteo_texte": "Couvert, brume en soirée",
+  "trafic": "fluide",
+  "trafic_texte": "Pas d'incident signalé",
+  "conseil": "Phares allumés, brume possible : bonne soirée !",
+  "texte": "Bonsoir ! Ciel couvert, 7° toute la soirée, brume possible vers 21h — Retour Floirac → Saint-Gervais : 🟢 trafic fluide, pas d'incident signalé (A10 fermée vers Blaye seulement à partir de 23h). Phares allumés, brume possible : bonne soirée !",
+  "sources": [
+   {
+    "titre": "Met Office – Bordeaux",
+    "url": "https://weather.metoffice.gov.uk/forecast/ezzx5n8bq?new-design=false"
+   },
+   {
+    "titre": "Bouger à Bordeaux – A10 fermée la nuit du 8 au 9 décembre",
+    "url": "https://www.bougerabordeaux.com/actu/news/a10-gironde-fermeture-convoi-nuit-8-9-decembre-2026/"
+   },
+   {
+    "titre": "Bison Futé Bordeaux",
+    "url": "https://www.bison-fute.gouv.fr/bordeaux.html"
+   }
+  ],
+  "cree_le": "2026-12-08T16:48:00+01:00",
+  "id": "2026-12-08-soir",
+  "image": "img/2026-12-08-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-07",
   "date_label": "Lundi 7 décembre",
   "moment": "soir",
