@@ -1,5 +1,39 @@
 [
  {
+  "date_iso": "2026-12-09",
+  "date_label": "Mercredi 9 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 7,
+  "tmax": 8,
+  "meteo_texte": "Couvert et sec, frais",
+  "trafic": "fluide",
+  "trafic_texte": "Pas d'incident signalé sur le trajet",
+  "conseil": "Nuit tôt : phares allumés, et bonne soirée !",
+  "texte": "Bonsoir ! Ciel couvert et sec, 8° puis 7° en soirée, vent faible — Retour Floirac → Saint-Gervais : 🟢 trafic fluide, pas d'incident signalé sur la rocade rive droite ni l'A10 (temps TomTom indisponible ce soir). Nuit tôt : phares allumés, et bonne soirée !",
+  "sources": [
+   {
+    "titre": "Météo Sud Ouest – Bordeaux",
+    "url": "https://www.meteo-sudouest.fr/previsions/ville/bordeaux/33000/gironde"
+   },
+   {
+    "titre": "Tameteo – Bordeaux",
+    "url": "https://www.tameteo.com/meteo_Bordeaux-Europe-France-Gironde-LFBD-1-26136.html"
+   },
+   {
+    "titre": "Rocade Bordeaux en direct",
+    "url": "https://www.rocadebordeaux.com/"
+   },
+   {
+    "titre": "Trafic en direct – Rocade de Bordeaux",
+    "url": "https://traficendirect.fr/route/rocade-bordeaux"
+   }
+  ],
+  "cree_le": "2026-12-09T16:52:00+01:00",
+  "id": "2026-12-09-soir",
+  "image": "img/2026-12-09-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-08",
   "date_label": "Mardi 8 décembre",
   "moment": "soir",
