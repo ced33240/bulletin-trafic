@@ -1,5 +1,39 @@
 [
  {
+  "date_iso": "2026-12-10",
+  "date_label": "Jeudi 10 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 10,
+  "tmax": 12,
+  "meteo_texte": "Nuageux, bruine possible en soirée",
+  "trafic": "fluide",
+  "trafic_texte": "Pas d'incident signalé sur le trajet",
+  "conseil": "Allumez vos phares, la nuit tombe tôt. Bonne soirée !",
+  "texte": "Bonsoir ! Nuageux, 12° puis 10° vers 20h, bruine possible en soirée — Retour Floirac → Saint-Gervais : 🟢 trafic fluide, pas d'incident signalé sur le trajet. Allumez vos phares, la nuit tombe tôt. Bonne soirée !",
+  "sources": [
+   {
+    "titre": "Rocade Bordeaux – info trafic",
+    "url": "https://www.rocadebordeaux.com/"
+   },
+   {
+    "titre": "Bison Futé Bordeaux",
+    "url": "https://www.bison-fute.gouv.fr/bordeaux.html"
+   },
+   {
+    "titre": "Météo-France Bordeaux",
+    "url": "https://meteofrance.com/previsions-meteo-france/bordeaux/33000"
+   },
+   {
+    "titre": "Sud Ouest via Head Topics – météo du 10 décembre",
+    "url": "https://fr.headtopics.com/news/meteo-bordeaux-10-decembre-2026-brouillard-matinal-et-90609719"
+   }
+  ],
+  "cree_le": "2026-12-10T16:55:00+01:00",
+  "id": "2026-12-10-soir",
+  "image": "img/2026-12-10-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-09",
   "date_label": "Mercredi 9 décembre",
   "moment": "soir",
