@@ -1,5 +1,35 @@
 [
  {
+  "date_iso": "2026-12-11",
+  "date_label": "Vendredi 11 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 10,
+  "tmax": 12,
+  "meteo_texte": "Nuageux, sec, ciel dégagé ensuite",
+  "trafic": "fluide",
+  "trafic_texte": "Pas d'incident, un peu dense à Lormont",
+  "conseil": "Phares allumés tôt, et bon week-end !",
+  "texte": "Bonsoir ! Nuageux et sec, 12° puis 10° vers 20h, ciel plus dégagé ensuite — Retour Floirac → Saint-Gervais : 🟢 trafic fluide, pas d'incident, un peu dense vers Lormont. Phares allumés tôt, et bon week-end !",
+  "sources": [
+   {
+    "titre": "Trafic rocade Bordeaux",
+    "url": "https://www.trafic-bordeaux.fr/"
+   },
+   {
+    "titre": "Bouger à Bordeaux – météo du 11 décembre",
+    "url": "https://www.bougerabordeaux.com/actu/news/meteo-bordeaux-2026-12-11/"
+   },
+   {
+    "titre": "Beloud / Sud Ouest – météo du 11 décembre",
+    "url": "https://www.beloud.com/news/151860757"
+   }
+  ],
+  "cree_le": "2026-12-11T16:48:00+01:00",
+  "id": "2026-12-11-soir",
+  "image": "img/2026-12-11-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-10",
   "date_label": "Jeudi 10 décembre",
   "moment": "soir",
