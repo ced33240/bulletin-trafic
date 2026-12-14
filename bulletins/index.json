@@ -1,5 +1,39 @@
 [
  {
+  "date_iso": "2026-12-14",
+  "date_label": "Lundi 14 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 11,
+  "tmax": 15,
+  "meteo_texte": "Éclaircies, doux, soirée sèche",
+  "trafic": "fluide",
+  "trafic_texte": "Rive droite fluide, accident Lormont sens inverse",
+  "conseil": "Nuit à 17h15 : phares allumés, bonne soirée !",
+  "texte": "Bonsoir ! Éclaircies et douceur, 15° maintenant, environ 11° vers 20h, soirée sèche — Retour Floirac → Saint-Gervais : 🟢 trafic fluide sur la rive droite (accident sur la bande d'arrêt d'urgence à Lormont, mais dans le sens inverse). Nuit à 17h15 : phares allumés, bonne soirée !",
+  "sources": [
+   {
+    "titre": "Rocade Bordeaux, info trafic en direct",
+    "url": "https://www.rocadebordeaux.com/"
+   },
+   {
+    "titre": "Travaux sur l'A10 au nord de Bordeaux (Sud Ouest via Head Topics)",
+    "url": "https://fr.headtopics.com/news/travaux-sur-l-a10-pendant-deux-nuits-ces-portions-seront-90684710"
+   },
+   {
+    "titre": "Météo du 14 au 17 décembre en Gironde (Sud Ouest via Head Topics)",
+    "url": "https://fr.headtopics.com/news/meteo-du-14-au-17-decembre-brouillard-et-pluie-attendus-90694486"
+   },
+   {
+    "titre": "AccuWeather Bordeaux",
+    "url": "https://www.accuweather.com/fr/fr/bordeaux/131913/daily-weather-forecast/131913"
+   }
+  ],
+  "cree_le": "2026-12-14T16:50:00+01:00",
+  "id": "2026-12-14-soir",
+  "image": "img/2026-12-14-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-11",
   "date_label": "Vendredi 11 décembre",
   "moment": "soir",
