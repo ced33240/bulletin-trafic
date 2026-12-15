@@ -1,5 +1,39 @@
 [
  {
+  "date_iso": "2026-12-15",
+  "date_label": "Mardi 15 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 8,
+  "tmax": 14,
+  "meteo_texte": "Ensoleillé, fraîcheur en soirée",
+  "trafic": "fluide",
+  "trafic_texte": "Rocade rive droite et A10 dégagées",
+  "conseil": "Soleil couchant à 17h21 : phares allumés, bonne soirée !",
+  "texte": "Bonsoir ! Ensoleillé, 14° puis 8° vers 20h, pas de pluie — Retour Floirac → Saint-Gervais : 🟢 fluide, rocade rive droite et A10 dégagées. Soleil couchant à 17h21 : phares allumés, bonne soirée !",
+  "sources": [
+   {
+    "titre": "Trafic rocade Bordeaux en temps réel",
+    "url": "https://www.trafic-bordeaux.fr/"
+   },
+   {
+    "titre": "Rocade de Bordeaux : accident et fermeture aujourd'hui",
+    "url": "https://traficendirect.fr/route/rocade-bordeaux"
+   },
+   {
+    "titre": "Météo Bordeaux aujourd'hui (tameteo)",
+    "url": "https://www.tameteo.com/bordeaux/aujourdhui"
+   },
+   {
+    "titre": "Observations Bordeaux (Meteociel)",
+    "url": "https://meteociel.fr/temps-reel/obs_villes.php?code2=7510"
+   }
+  ],
+  "cree_le": "2026-12-15T16:48:00+01:00",
+  "id": "2026-12-15-soir",
+  "image": "img/2026-12-15-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-14",
   "date_label": "Lundi 14 décembre",
   "moment": "soir",
