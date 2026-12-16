@@ -1,5 +1,35 @@
 [
  {
+  "date_iso": "2026-12-16",
+  "date_label": "Mercredi 16 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 10,
+  "tmax": 14,
+  "meteo_texte": "Ciel voilé, sec, doux",
+  "trafic": "fluide",
+  "trafic_texte": "Pas d'incident signalé",
+  "conseil": "Phares dès 17h30, et bonne soirée !",
+  "texte": "Bonsoir ! Ciel voilé et sec, 14° en fin d'après-midi, 10° vers 20h — Retour Floirac → Saint-Gervais : 🟢 trafic fluide, pas d'incident signalé (sortie 40b Saint-André-de-Cubzac fermée vers Paris à partir de 22h seulement). Phares dès 17h30, et bonne soirée !",
+  "sources": [
+   {
+    "titre": "Météo Bordeaux 16 décembre – Bouger à Bordeaux",
+    "url": "https://bougerabordeaux.com/actu/news/meteo-bordeaux-2026-12-16"
+   },
+   {
+    "titre": "Travaux A10 nord de Bordeaux, 14-16 décembre – Vinci Autoroutes",
+    "url": "https://www.vinci-autoroutes.com/fr/actualites/travaux/14-au-16-decembre-2026-travaux-sur-la10-nord-de-bordeaux/"
+   },
+   {
+    "titre": "Bison Futé Bordeaux",
+    "url": "https://www.bison-fute.gouv.fr/bordeaux.html"
+   }
+  ],
+  "cree_le": "2026-12-16T16:48:00+01:00",
+  "id": "2026-12-16-soir",
+  "image": "img/2026-12-16-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-15",
   "date_label": "Mardi 15 décembre",
   "moment": "soir",
