@@ -1,5 +1,35 @@
 [
  {
+  "date_iso": "2026-12-17",
+  "date_label": "Jeudi 17 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 10,
+  "tmax": 10,
+  "meteo_texte": "Couvert et sec, doux",
+  "trafic": "perturbe",
+  "trafic_texte": "Tram en panne : rocade sans doute chargée",
+  "conseil": "Nuit tombée : phares allumés, bonne soirée !",
+  "texte": "Bonsoir ! Ciel couvert et sec, environ 10° en soirée, vent de sud faible — Retour Floirac → Saint-Gervais : 🟠 trafic perturbé, tram en panne dans la métropole, rocade sans doute plus chargée. Nuit tombée : phares allumés, bonne soirée !",
+  "sources": [
+   {
+    "titre": "Panne générale du tram – Seven Radio",
+    "url": "https://sevenradio.fr/2026/12/17/panne-generale-le-reseau-de-tramways-totalement-paralyse-dans-lagglomeration-bordelaise/"
+   },
+   {
+    "titre": "Météo Bordeaux – Météo Sud Ouest",
+    "url": "https://www.meteo-sudouest.fr/previsions/ville/bordeaux/33000/gironde"
+   },
+   {
+    "titre": "Travaux A10 nord de Bordeaux – Vinci Autoroutes",
+    "url": "https://www.vinci-autoroutes.com/fr/actualites/travaux/semaine-du-14-decembre-2026-conditions-de-circulation-sur-la10/"
+   }
+  ],
+  "cree_le": "2026-12-17T16:50:00+01:00",
+  "id": "2026-12-17-soir",
+  "image": "img/2026-12-17-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-16",
   "date_label": "Mercredi 16 décembre",
   "moment": "soir",
