@@ -1,5 +1,35 @@
 [
  {
+  "date_iso": "2026-12-18",
+  "date_label": "Vendredi 18 décembre",
+  "moment": "soir",
+  "sens": "Floirac > Saint-Gervais",
+  "tmin": 11,
+  "tmax": 12,
+  "meteo_texte": "Très nuageux, rafales, vigilance orages",
+  "trafic": "perturbe",
+  "trafic_texte": "Accident signalé à Cenon, rocade saturée",
+  "conseil": "Phares allumés, prudence au vent. Bon week-end !",
+  "texte": "Bonsoir ! Très nuageux, 12° puis 11° vers 20h, rafales et vigilance jaune orages en Gironde jusqu'à minuit — Retour Floirac → Saint-Gervais : temps de trajet indisponible ce soir 🟠 trafic perturbé : accident signalé à Cenon, rocade saturée (plus fluide après 19h30). Phares allumés, prudence au vent. Bon week-end !",
+  "sources": [
+   {
+    "titre": "Rocade Bordeaux – trafic en direct",
+    "url": "https://www.rocadebordeaux.com/"
+   },
+   {
+    "titre": "Prévisions météo Bordeaux 18 décembre 2026",
+    "url": "https://1001rss.com/article/4580687-bordeaux-previsions-meteo-du-vendredi-18-decembre-2026"
+   },
+   {
+    "titre": "Vigilance Gironde orages et vent",
+    "url": "https://fr.headtopics.com/news/meteo-france-place-la-gironde-en-double-vigilance-des-90851181"
+   }
+  ],
+  "cree_le": "2026-12-18T16:52:00+01:00",
+  "id": "2026-12-18-soir",
+  "image": "img/2026-12-18-soir.jpg"
+ },
+ {
   "date_iso": "2026-12-17",
   "date_label": "Jeudi 17 décembre",
   "moment": "soir",
